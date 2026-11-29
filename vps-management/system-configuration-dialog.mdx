@@ -45,6 +45,10 @@ This first group contains startup timing, firmware, TPM and CPU presentation. **
 
 The second group selects the virtual video, disk and network devices. Confirm that the installed OS has a compatible driver before changing a device.
 
+<Warning>
+  **UEFI or vTPM requires Disk Driver → VirtIO. IDE will not work with this configuration.** Disk Driver is separate from Network Driver. If a Windows installer cannot see the disk, load the appropriate VirtIO storage driver instead of switching to IDE. See the [boot mode and TPM guide](/vps-management/efi-vs-bios-and-tpm).
+</Warning>
+
 <Frame caption="Video, disk and network drivers are separate choices.">
   <div style={{ background: "#0b1830", padding: "24px", borderRadius: "12px", borderTop: "3px solid #14b8a6" }}>
     <img src="/assets/vps-guides/settings-drivers.png" alt="Display and Drivers card with Video Driver, Disk Driver and Network Driver controls" />
@@ -69,7 +73,7 @@ The last group controls the VNC keyboard layout and the service description.
 | **CPU cores / sockets** | Controls whether virtual CPUs appear as cores in one socket or as multiple sockets. Match your OS and software's socket limits; this does not change the number of vCPUs in your plan. |
 | **CPU Model** | Host CPU Passthrough exposes the host processor's available features. A more generic model may be needed for compatibility. Check application requirements before changing it. |
 | **Video Driver** | Select a display adapter supported by your OS. Cirrus is a compatibility option; QXL needs suitable drivers. This controls the virtual display, not RDP access. |
-| **Disk Driver** | Virtio is designed for virtual machines and needs OS driver support. Windows or a custom ISO may need Virtio drivers installed before you switch. Legacy IDE is available for systems that require it. |
+| **Disk Driver** | Virtio is designed for virtual machines and needs OS driver support. Windows or a custom ISO may need Virtio drivers installed before you switch. **UEFI or vTPM requires VirtIO.** Legacy IDE is available only for compatible BIOS systems with TPM disabled. |
 | **Network Driver** | Virtio is the usual virtual-machine option; E1000 and RTL8139 provide compatibility alternatives. A change may make the OS detect a new adapter, so check its IP configuration afterwards. |
 | **VNC Keymap** | Match the console keyboard layout to your keyboard. Check symbols and punctuation before setting passwords in the console. |
 | **Description** | A label to help you identify the VPS in your account. It is used as the hostname during a fresh installation; changing it later does not rename an already installed system. |

@@ -75,6 +75,10 @@ Keep the portal console (or your VNC client) ready—you’ll need it to interac
 
 ## Mount and Boot the ISO
 
+<Warning>
+  When using **UEFI or vTPM**, set **Settings → Display & Drivers → Disk Driver → VirtIO** before booting the ISO. **IDE will not work with this configuration.** Windows installers may need the VirtIO storage driver loaded before the disk appears. Before changing an existing installation, prepare its driver and backup; see the [boot mode, TPM and disk-driver guide](/vps-management/efi-vs-bios-and-tpm).
+</Warning>
+
 <Steps>
   <Step title="Switch to ISO Boot">
     Stay on the <strong>Installation</strong> view and open the <strong>ISO Boot</strong> sub-tab.
