@@ -110,13 +110,33 @@
     "permanent": true
   },
   {
+    "source": "/faq/billing-lifecycle/blocked-crypto-payment",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "permanent": true
+  },
+  {
+    "source": "/faq/billing-lifecycle/blocked-crypto-payment.md",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
+    "permanent": true
+  },
+  {
+    "source": "/faq/billing-lifecycle/late-crypto-payment",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "permanent": true
+  },
+  {
+    "source": "/faq/billing-lifecycle/late-crypto-payment.md",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
+    "permanent": true
+  },
+  {
     "source": "/faq/billing-lifecycle/btc-payment-arrived-after-the-payment-window",
-    "destination": "/faq/billing-lifecycle/late-crypto-payment",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
     "permanent": true
   },
   {
     "source": "/faq/billing-lifecycle/btc-payment-arrived-after-the-payment-window.md",
-    "destination": "/faq/billing-lifecycle/late-crypto-payment.md",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
     "permanent": true
   },
   {
@@ -141,12 +161,12 @@
   },
   {
     "source": "/faq/billing-lifecycle/handling-blocked-cryptocurrency-payments-cryptomus",
-    "destination": "/faq/billing-lifecycle/blocked-crypto-payment",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
     "permanent": true
   },
   {
     "source": "/faq/billing-lifecycle/handling-blocked-cryptocurrency-payments-cryptomus.md",
-    "destination": "/faq/billing-lifecycle/blocked-crypto-payment.md",
+    "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
     "permanent": true
   },
   {

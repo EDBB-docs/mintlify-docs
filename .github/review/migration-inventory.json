@@ -5,7 +5,7 @@
     "action": "retain",
     "title": "Acceptable Use Policy",
     "sidebarTitle": "Acceptable use",
-    "description": "Understand prohibited activity, IPv6 address limits, abuse handling and customer responsibilities when using EDBB VPS hosting services.",
+    "description": "Understand prohibited activity including casino and gambling content, IPv6 address limits, abuse handling and customer responsibilities when using EDBB VPS hosting services.",
     "redirect_destination": "",
     "reason": "Clear established route retained; content and metadata reviewed."
   },
@@ -95,7 +95,7 @@
     "action": "retain",
     "title": "Which payment methods does EDBB accept?",
     "sidebarTitle": "Payment methods",
-    "description": "Review supported cards, PayPal, cryptocurrencies and bank-transfer arrangements. Download EDBB EUR bank details and confirm your payment reference with support.",
+    "description": "EDBB accepts credit cards, PayPal, Apple Pay, Google Pay and Alipay, plus invitation-only Direct Debit and manual bank transfers.",
     "redirect_destination": "",
     "reason": "Clear established route retained; content and metadata reviewed."
   },
@@ -141,13 +141,13 @@
   },
   {
     "existing_path": "/faq/billing-lifecycle/btc-payment-arrived-after-the-payment-window",
-    "final_path": "/faq/billing-lifecycle/late-crypto-payment",
-    "action": "rename",
-    "title": "Crypto payment arrived after the time window",
-    "sidebarTitle": "Late crypto payments",
-    "description": "If your crypto payment misses the quoted window, share the transaction details with EDBB so we can reconcile it manually.",
-    "redirect_destination": "/faq/billing-lifecycle/late-crypto-payment",
-    "reason": "Shorter task-based route reflecting the revised scope."
+    "final_path": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "action": "merge",
+    "title": "Cryptocurrency payment help",
+    "sidebarTitle": "Crypto payment help",
+    "description": "Get help with a cryptocurrency payment you already sent, including late, partial and duplicate transfers.",
+    "redirect_destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "reason": "Keep support for previous transfers together after cryptocurrency checkout was suspended."
   },
   {
     "existing_path": "/faq/billing-lifecycle/can-i-get-a-refund",
@@ -190,12 +190,52 @@
     "reason": "Clear established route retained; content and metadata reviewed."
   },
   {
+    "existing_path": "/faq/billing-lifecycle/blocked-crypto-payment",
+    "final_path": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "action": "merge",
+    "title": "Cryptocurrency payment help",
+    "sidebarTitle": "Crypto payment help",
+    "description": "Get help with a cryptocurrency payment you already sent, including late, partial and duplicate transfers.",
+    "redirect_destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "reason": "Keep support for previous transfers together after cryptocurrency checkout was suspended."
+  },
+  {
+    "existing_path": "/faq/billing-lifecycle/late-crypto-payment",
+    "final_path": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "action": "merge",
+    "title": "Cryptocurrency payment help",
+    "sidebarTitle": "Crypto payment help",
+    "description": "Get help with a cryptocurrency payment you already sent, including late, partial and duplicate transfers.",
+    "redirect_destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "reason": "Keep support for previous transfers together after cryptocurrency checkout was suspended."
+  },
+  {
+    "existing_path": "/faq/billing-lifecycle/cryptocurrency-payments",
+    "final_path": "/faq/billing-lifecycle/cryptocurrency-payments",
+    "action": "create",
+    "title": "Cryptocurrency payments are temporarily unavailable",
+    "sidebarTitle": "Cryptocurrency payments",
+    "description": "How to pay an invoice or top up your account while cryptocurrency payments are suspended, and where to get help with a previous transfer.",
+    "redirect_destination": "",
+    "reason": "Explain temporary unavailability and direct customers to current payment methods."
+  },
+  {
+    "existing_path": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "final_path": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "action": "create",
+    "title": "Cryptocurrency payment help",
+    "sidebarTitle": "Crypto payment help",
+    "description": "Get help with a cryptocurrency payment you already sent, including late, partial and duplicate transfers.",
+    "redirect_destination": "",
+    "reason": "Help customers with previous transfers and payment reviews."
+  },
+  {
     "existing_path": "/faq/billing-lifecycle/cryptocurrency-payments-confirmation-guide-edbb",
     "final_path": "/faq/billing-lifecycle/crypto-confirmations",
     "action": "rename",
-    "title": "Cryptocurrency payment confirmations",
-    "sidebarTitle": "Crypto confirmations",
-    "description": "Check the coin, network, amount and confirmation status shown for your crypto invoice. Learn when payment is recognized and how to report a delay.",
+    "title": "Blockchain confirmations for cryptocurrency payments",
+    "sidebarTitle": "Blockchain confirmations",
+    "description": "How to check a previous cryptocurrency transfer when the blockchain shows a confirmation but your invoice still shows an unpaid balance.",
     "redirect_destination": "/faq/billing-lifecycle/crypto-confirmations",
     "reason": "Shorter task-based route reflecting the revised scope."
   },
@@ -231,13 +271,13 @@
   },
   {
     "existing_path": "/faq/billing-lifecycle/handling-blocked-cryptocurrency-payments-cryptomus",
-    "final_path": "/faq/billing-lifecycle/blocked-crypto-payment",
-    "action": "rename",
-    "title": "Blocked cryptocurrency payment",
-    "sidebarTitle": "Blocked crypto payments",
-    "description": "If Cryptomus flags a payment as suspicious, complete the compliance questionnaire or contact their support with your TXID.",
-    "redirect_destination": "/faq/billing-lifecycle/blocked-crypto-payment",
-    "reason": "Shorter task-based route reflecting the revised scope."
+    "final_path": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "action": "merge",
+    "title": "Cryptocurrency payment help",
+    "sidebarTitle": "Crypto payment help",
+    "description": "Get help with a cryptocurrency payment you already sent, including late, partial and duplicate transfers.",
+    "redirect_destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+    "reason": "Keep support for previous transfers together after cryptocurrency checkout was suspended."
   },
   {
     "existing_path": "/faq/billing-lifecycle/how-fast-instant-delivery",
@@ -1198,5 +1238,15 @@
     "description": "Find the EDBB steps for restarting or reinstalling a VPS, changing IP addresses, activating upgrades, managing traffic and renewals, and recovering access.",
     "redirect_destination": "",
     "reason": "EDBB overview for provisioning emails, with current control labels and links to detailed workflows."
+  },
+  {
+    "existing_path": "/faq/data-processing-agreement",
+    "final_path": "/faq/data-processing-agreement",
+    "action": "create",
+    "title": "Data Processing Agreement (DPA)",
+    "sidebarTitle": "Data Processing Agreement",
+    "description": "Download the EDBB DPA, obtain a countersigned copy and understand our policy on bespoke amendments.",
+    "redirect_destination": "",
+    "reason": "Register the existing Data Processing Agreement page already in the published navigation."
   }
 ]
