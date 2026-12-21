@@ -95,7 +95,9 @@
               "faq/billing-lifecycle/credit-card-reservation-vs-payment",
               "faq/billing-lifecycle/cryptocurrency-payments",
               "faq/billing-lifecycle/crypto-confirmations",
-              "faq/billing-lifecycle/cryptocurrency-payment-help"
+              "faq/billing-lifecycle/cryptocurrency-payment-help",
+              "faq/billing-lifecycle/late-crypto-payment",
+              "faq/billing-lifecycle/blocked-crypto-payment"
             ]
           },
           {
@@ -370,33 +372,13 @@
       "permanent": true
     },
     {
-      "source": "/faq/billing-lifecycle/blocked-crypto-payment",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
-      "permanent": true
-    },
-    {
-      "source": "/faq/billing-lifecycle/blocked-crypto-payment.md",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
-      "permanent": true
-    },
-    {
-      "source": "/faq/billing-lifecycle/late-crypto-payment",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
-      "permanent": true
-    },
-    {
-      "source": "/faq/billing-lifecycle/late-crypto-payment.md",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
-      "permanent": true
-    },
-    {
       "source": "/faq/billing-lifecycle/btc-payment-arrived-after-the-payment-window",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+      "destination": "/faq/billing-lifecycle/late-crypto-payment",
       "permanent": true
     },
     {
       "source": "/faq/billing-lifecycle/btc-payment-arrived-after-the-payment-window.md",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
+      "destination": "/faq/billing-lifecycle/late-crypto-payment.md",
       "permanent": true
     },
     {
@@ -421,12 +403,12 @@
     },
     {
       "source": "/faq/billing-lifecycle/handling-blocked-cryptocurrency-payments-cryptomus",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help",
+      "destination": "/faq/billing-lifecycle/blocked-crypto-payment",
       "permanent": true
     },
     {
       "source": "/faq/billing-lifecycle/handling-blocked-cryptocurrency-payments-cryptomus.md",
-      "destination": "/faq/billing-lifecycle/cryptocurrency-payment-help.md",
+      "destination": "/faq/billing-lifecycle/blocked-crypto-payment.md",
       "permanent": true
     },
     {

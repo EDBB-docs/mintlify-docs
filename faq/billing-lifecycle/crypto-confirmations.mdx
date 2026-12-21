@@ -1,28 +1,47 @@
 ---
-title: "Blockchain confirmations for cryptocurrency payments"
-sidebarTitle: "Blockchain confirmations"
-description: "How to check a previous cryptocurrency transfer when the blockchain shows a confirmation but your invoice still shows an unpaid balance."
+title: "Cryptocurrency payment confirmations"
+sidebarTitle: "Crypto confirmations"
+description: "Check the coin, network, amount and confirmation status shown for your crypto invoice. Learn when payment is recognized and how to report a delay."
 ---
-
-<Note>
-  Cryptocurrency payments are [temporarily unavailable](/faq/billing-lifecycle/cryptocurrency-payments). Do not send funds to a previous payment address or use an old QR code.
-</Note>
 
 <span id="track-your-payment" />
 <span id="typical-thresholds" />
-<span id="before-sending" />
+
+A cryptocurrency invoice is paid only after EDBB credits the confirmed transfer to the invoice. Sending a transaction or seeing it in a wallet does not by itself complete payment or start VPS provisioning.
+
+## Before sending
+
+1. Open the payment page for the correct EDBB invoice.
+2. Select **EDBB Crypto** and match the [currency and network](/faq/billing-lifecycle/cryptocurrency-payments#supported-currencies-and-networks) to your wallet or exchange.
+3. Check the amount, address, expiry time and any memo/tag shown for that specific payment.
+4. Account for wallet or exchange withdrawal fees so the required amount reaches the payment address. Do not send an arbitrary extra amount.
+
 <span id="confirmation-basics" />
-<span id="check-confirmations" />
 
-## How to check a previous payment
+<span id="how-to-check-a-previous-payment" />
 
-A blockchain confirmation means a network has recorded your transaction. It does not show whether the payment was applied to your EDBB invoice.
+## Check confirmations
 
-1. Check your wallet or exchange history for the transfer status and transaction ID (TXID).
-2. Open the invoice in the [EDBB Control Panel](https://my.edbb.com/clientarea.php) and check the remaining balance.
-3. If the invoice still shows **Unpaid**, [contact support](/faq/billing-lifecycle/cryptocurrency-payment-help#contact-support) with the invoice number, currency, network, amount and TXID before paying again.
+Confirmation times depend on the network. A wallet or exchange may also take time to broadcast a withdrawal.
+
+1. Find the transaction ID (TXID) in your wallet or exchange.
+2. Check the destination, amount and status in the explorer for your network.
+3. Open your invoice in the [EDBB Control Panel](https://my.edbb.com/clientarea.php) to check the credited amount and remaining balance.
+
+| Network | Explorer |
+| --- | --- |
+| Bitcoin | [Blockchain.com](https://www.blockchain.com/explorer) |
+| Ethereum | [Etherscan](https://etherscan.io) |
+| Tron | [Tronscan](https://tronscan.org) |
+| BNB Smart Chain | [BscScan](https://bscscan.com) |
 
 <span id="if-the-timer-expires" />
-<span id="if-the-invoice-remains-unpaid" />
 
-For a late, blocked or duplicate transfer, see [help with a previous cryptocurrency payment](/faq/billing-lifecycle/cryptocurrency-payment-help).
+## If the invoice remains unpaid
+
+Contact [support@edbb.com](mailto:support@edbb.com) with the invoice number, TXID, currency, network, amount and time sent. Never provide wallet seed phrases or private keys. Do not send a second payment before establishing what happened to the first.
+
+- [Payment arrived after the window](/faq/billing-lifecycle/late-crypto-payment)
+- [Blocked payment review](/faq/billing-lifecycle/blocked-crypto-payment)
+- [Partial or duplicate payments](/faq/billing-lifecycle/cryptocurrency-payment-help)
+- [Accepted payment methods](/faq/billing-lifecycle/accepted-payment-methods)

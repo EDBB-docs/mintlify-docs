@@ -1,19 +1,56 @@
 ---
-title: "Cryptocurrency payments are temporarily unavailable"
+title: "Pay with cryptocurrency"
 sidebarTitle: "Cryptocurrency payments"
-description: "How to pay an invoice or top up your account while cryptocurrency payments are suspended, and where to get help with a previous transfer."
+description: "Pay an EDBB invoice or top up account credit with BTC, ETH, TRX, BNB, USDC or USDT. Check the network, amount, fee and payment window."
 ---
 
-Due to regulatory requirements, we are unable to offer cryptocurrency payments for the time being. We are working to restore this option through a payment provider fully regulated under MiCA.
+Open an unpaid invoice in the [EDBB Control Panel](https://my.edbb.com/clientarea.php) and choose **EDBB Crypto** under **Payment Method**.
 
-<Note>
-  Do not send funds to a previous payment address or use an old QR code.
-</Note>
+## Supported currencies and networks
+
+Choose a currency and a network that your wallet or exchange supports. EDBB accepts the following nine combinations.
+
+| Currency | Blockchain | Transfer type |
+| --- | --- | --- |
+| Bitcoin (BTC) | Bitcoin | Native BTC, on-chain |
+| Ether (ETH) | Ethereum | Native ETH |
+| TRON (TRX) | Tron | Native TRX |
+| BNB | BNB Smart Chain (BSC) | Native BNB |
+| USD Coin (USDC) | Ethereum | ERC-20 |
+| USDC (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
+| Tether (USDT) | Ethereum | ERC-20 |
+| Tether (USDT) | Tron | TRC-20 |
+| USDT (Binance-Peg) | BNB Smart Chain (BSC) | BEP-20 |
+
+<Warning>
+  Check the network as well as the currency. For example, USDT on Tron (TRC-20) and USDT on Ethereum (ERC-20) use different networks. Transfers on the wrong network may be unrecoverable.
+</Warning>
 
 ## Paying an invoice or topping up your account
 
-Open your invoice in the [EDBB Control Panel](https://my.edbb.com/clientarea.php) and choose an available payment method. You can use a credit card, PayPal, Apple Pay, Google Pay or Alipay where available. See [accepted payment methods](/faq/billing-lifecycle/accepted-payment-methods) for details, including bank transfers for larger account top-ups.
+<Steps>
+  <Step title="Open the correct invoice">
+    For a service payment, open the unpaid invoice. To [top up account credit](/faq/billing-lifecycle/how-to-add-account-credit#crypto-payment-tips), go to **Billing → Add Funds** and enter the amount in EUR.
+  </Step>
+  <Step title="Choose EDBB Crypto">
+    Select your currency and network. Check the address, amount and timer. The [exchange rate](/faq/billing-lifecycle/currency-conversion#paying-with-crypto) and payment instructions are valid for **12 hours**.
+  </Step>
+  <Step title="Send the exact amount">
+    Use the address or QR code on the current payment page. Never reuse an address from a previous payment. Check that the full amount will arrive after withdrawal fees.
+  </Step>
+  <Step title="Check the invoice status">
+    Follow the payment status in the Control Panel. Provisioning begins after the required [blockchain confirmations](/faq/billing-lifecycle/crypto-confirmations) and full payment of the invoice.
+  </Step>
+</Steps>
+
+## Fees and exchange rates
+
+EDBB charges **€2.21 only for USDT on Tron (TRC-20)**. This fee is included in the amount shown at checkout. Pay any wallet, exchange or network fees separately.
+
+Checkout converts the EUR invoice amount into your chosen cryptocurrency. Use the amount shown even if you are paying with USDT or USDC. If your timer expires before you send funds, reopen your invoice for a new quote.
 
 ## If you already sent cryptocurrency
 
-Check the invoice status before paying again. If the payment is missing, late or duplicated, [contact support](/faq/billing-lifecycle/cryptocurrency-payment-help#contact-support) with the invoice number, currency, network and transaction ID (TXID).
+**Check the invoice before sending another payment.** Keep the transaction ID (TXID) from your wallet or exchange. See [crypto payment help](/faq/billing-lifecycle/cryptocurrency-payment-help) for missing, partial or duplicate payments, [late payments](/faq/billing-lifecycle/late-crypto-payment) or [payments under review](/faq/billing-lifecycle/blocked-crypto-payment).
+
+For refund requests, see the [cryptocurrency refund requirements](/faq/billing-lifecycle/cancellation-and-refund-policy#cryptocurrency-refund-requirements).
